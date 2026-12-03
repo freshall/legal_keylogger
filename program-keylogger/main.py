@@ -11,7 +11,7 @@ import threading
 
 from server import *
 
-
+from PyQt5 import QtCore, QtGui, QtWidgets
 from PyQt5.QtWidgets import QSystemTrayIcon, QMenu, QAction, QGraphicsView, QGraphicsScene, QGraphicsEllipseItem
 
 import warnings
